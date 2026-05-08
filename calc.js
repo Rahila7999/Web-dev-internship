@@ -1,0 +1,18 @@
+const add = (a, b) => a + b;
+
+const subtract = (a, b) => a - b;
+
+const multiply = (a, b) => a * b;
+
+const divide = (a, b) => a / b;
+
+// Testing calculator functions
+console.log("\nCalculator Operations:");
+
+console.log("Addition:", add(10, 5));
+
+console.log("Subtraction:", subtract(10, 5));
+
+console.log("Multiplication:", multiply(10, 5));
+
+console.log("Division:", divide(10, 5));
